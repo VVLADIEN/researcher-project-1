@@ -8,8 +8,8 @@
 
 Результаты записываются в results/<tag>/:
     summary.txt    — то же, что печатается в консоль;
-    metrics.json   — параметры, ошибки, множитель T, таблица окон, сравнение с alpha = 1;
-    fit.png, residuals.png, T_afc.png — графики (если не задан --no-plots).
+    metrics.json   — параметры, ошибки, таблица окон, сравнение с alpha = 1, отклонения в точках;
+    fit.png, residuals.png, T_afc.png — подгонка, отклонения, АЧХ множителя T (если не задан --no-plots).
 """
 import argparse
 import json
@@ -40,14 +40,12 @@ ap.add_argument("--alpha-fixed", type=float, default=None,
                 help="зафиксировать показатель alpha (1 — идеальная ёмкость двойного слоя катода)")
 ap.add_argument("--n-start", type=int, default=30, help="число стартовых точек подгонки")
 ap.add_argument("--seed", type=int, default=1, help="зерно генератора стартовых точек")
-ap.add_argument("--f-mark", default="50,117,300", help="частоты, Гц, для которых печатается множитель T")
 ap.add_argument("--tag", default="main", help="имя подпапки в results/")
 ap.add_argument("--no-plots", action="store_true", help="не строить графики")
 args = ap.parse_args()
 
 OUT = ROOT / "results" / args.tag
 OUT.mkdir(parents=True, exist_ok=True)
-F_MARK = [float(s) for s in args.f_mark.split(",") if s.strip()]
 F_PLOT = np.logspace(1, np.log10(600), 400)   # частоты для графика АЧХ, Гц
 
 lines = []
@@ -157,27 +155,17 @@ say("  эффективная ёмкость катода C_eff = %.1f мкФ, R
 say("  ошибка: красная %.2f %%, синяя %.2f %%, обе вместе %.2f %%"
     % (100 * main["rms_K2"], 100 * main["rms_A1"], 100 * main["rms"]))
 
-say("\nМножитель T = J_out/(J_C1 - J_C2): модуль и фаза")
-T_marks = []
-for f0 in F_MARK:
-    T = ratio(main["p"], 2 * np.pi * f0)
-    T_marks.append(dict(f_Hz=f0, abs=abs(T), phase_deg=float(np.degrees(np.angle(T)))))
-    say("  %4g Гц: %.3f, %.1f°" % (f0, abs(T), np.degrees(np.angle(T))))
-
 window_rows = []
 if len(fits) > 1:
     say("\nЗависимость от окна частот")
-    say("  окно, Гц      R_C     Q     alpha   C_eff   R_A    R_ct    C_A   ошибка  |T(117)|  фаза")
+    say("  окно, Гц      R_C     Q     alpha   C_eff   R_A    R_ct    C_A   ошибка")
     for ft in fits:
-        p = ft["p"]; T = ratio(p, 2 * np.pi * 117.0)
-        say("  %3g–%3g    %5.1f  %5.1f  %.3f   %5.1f  %5.1f  %5.1f  %5.0f   %4.2f %%   %.3f   %5.1f°"
+        p = ft["p"]
+        say("  %3g–%3g    %5.1f  %5.1f  %.3f   %5.1f  %5.1f  %5.1f  %5.0f   %4.2f %%"
             % (ft["win"] + (p[0], p[1] * 1e6, p[2], C_eff_of(p) * 1e6, p[3], p[4], p[5] * 1e6,
-                            100 * ft["rms"], abs(T), np.degrees(np.angle(T)))))
+                            100 * ft["rms"])))
         window_rows.append(dict(window_Hz=list(ft["win"]), n_points=ft["n"], **params_dict(p),
-                                rms_percent=100 * ft["rms"], T117_abs=abs(T),
-                                T117_phase_deg=float(np.degrees(np.angle(T)))))
-    vT = [abs(ratio(ft["p"], 2 * np.pi * 117.0)) for ft in fits]
-    say("  разброс |T| на 117 Гц по окнам: %.3f ... %.3f" % (min(vT), max(vT)))
+                                rms_percent=100 * ft["rms"]))
 
 comparison = None
 if args.alpha_fixed is None:
@@ -205,7 +193,7 @@ metrics = dict(
     model=model_name, window_Hz=list(main["win"]), n_points_per_curve=main["n"],
     params=params_dict(main["p"]),
     rms_K2_percent=100 * main["rms_K2"], rms_A1_percent=100 * main["rms_A1"], rms_percent=100 * main["rms"],
-    T=T_marks, windows=window_rows, comparison_alpha_1=comparison,
+    windows=window_rows, comparison_alpha_1=comparison,
     deviations_percent=[dict(f_Hz=float(f), Z_K2=float(a), Z_A1=float(b))
                         for f, a, b in zip(f_data, dev_K2, dev_A1)],
     settings=dict(n_start=args.n_start, seed=args.seed, alpha_fixed=args.alpha_fixed),
