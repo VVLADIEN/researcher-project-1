@@ -1,0 +1,28 @@
+{"final_score":87,"pass":true,
+"note":"Round scores come from two independent read-only critic agents. Comments are stored in condensed wording; full text is in the run chat. The minor edits listed under post_round_2_edits were made after the passing review and were not re-scored.",
+"rounds":[
+{"round":1,"target":"related_work.draft.md","answers_question":true,"score":78,"pass":false,
+"summary":"The draft addresses all three parts of the question and its formulas are correct, but the reliability paragraph has two substantive faults.",
+"gaps":["Blocking: the pivot frequency where |Y_CPE| and α decorrelate is not identified; it is not any frequency inside the window.","Blocking: propagation to C reports only R = 10 Ω cm², with R undefined and silently treated as exact.","Non-blocking: the ±0.007 uncertainty of α in [4] is unused.","Non-blocking: capacitance formulas are not connected to the Q–α compensation on real data."],
+"comments":[
+{"severity":"major: Spectra are better compared through |Y_CPE| at a frequency inside the measured window","issue":"False for most of the window; only the pivot decorrelates.","fix":"Name the pivot and its covariance formula."},
+{"severity":"major: our example with R = 10 Ω cm² gives 0.2% / 0.8%","issue":"Selective and under-specified; R = 10^4 gives 0.4% / 0.5%.","fix":"Define R, state assumptions, report both cases."},
+{"severity":"minor: The change in α alone ... would give −0.17 to −0.18","issue":"Own calculation not labelled; range not justified; 6 h omitted; α and Q_eff are sequential, not jointly fitted.","fix":"Label, justify, add 6 h, explain."},
+{"severity":"minor: the fall in Q_eff is not independent evidence","issue":"Demonstration through C and the ±0.007 uncertainty are missing.","fix":"Add both after verification."},
+{"severity":"minor: [4] truncated its spectra","issue":"Suggests that the KK test exposed the artifacts, but the data were KK consistent.","fix":"State that passing the test is not sufficient."},
+{"severity":"minor: Both [3] and [4] therefore recommend","issue":"The two papers have different reasons.","fix":"Separate them."},
+{"severity":"minor: Papers [1, 2, 3] obtain a capacitance","issue":"Too broad for [2].","fix":"Limit to [1, 3]; introduce [2] as a comparison."},
+{"severity":"minor: isolated CPE with 1% noise","issue":"Scope not carried into the conclusion.","fix":"Say the values are illustrative."},
+{"severity":"minor: Q_eff falls from 22.7 to 19.1","issue":"Units missing.","fix":"Give the units."}],
+"addressed":["pivot → defined with covariance formula, geometric mean and end-of-window values","covariance example → R defined, both cases and assumptions given","α-only change → labelled, 5–15.5 kHz range justified, 6 h used, sequential procedure stated","C and ±0.007 → added after recalculation in tools/q_alpha_check.py","KK versus artifact → stated as not sufficient","reasons of [3] and [4] → separated","[2] → presented as a comparison of interpretations","scope of calculation → stated as illustrative","units → added as printed in Table II"]},
+{"round":2,"target":"related_work.md before post_round_2_edits","answers_question":true,"score":87,"pass":true,
+"summary":"The prose answers all three parts of the question; re-derived formulas and numbers agree. What remains is minor.",
+"gaps":["Non-blocking: the local-impedance example in [4] is not used.","Non-blocking: the condition given in [3] for discriminating between the two models is not reported."],
+"comments":[
+{"severity":"minor: [1, 2] show that it has to be settled","issue":"Overstates the abstracts.","fix":"Mark as inference."},
+{"severity":"minor: controversies ... so the choice of distribution","issue":"Does not follow from [6].","fix":"Base it on [2] and [3]."},
+{"severity":"minor: Applying the blocking formula","issue":"Neglect of R_ct and the dependence of R_e on α are not stated.","fix":"Add a clause."},
+{"severity":"minor: 0.2% to 0.8%","issue":"Q, α and the meaning of the two R values are missing.","fix":"State them and give the reason."},
+{"severity":"minor: pivot frequency","issue":"Pivots differ between spectra.","fix":"Use one common frequency."},
+{"severity":"minor: equal errors at 1200 Hz","issue":"The affected quantity is not named.","fix":"Name it."}],
+"post_round_2_edits":["All six comments and both non-blocking gaps were addressed in related_work.md."]}]}

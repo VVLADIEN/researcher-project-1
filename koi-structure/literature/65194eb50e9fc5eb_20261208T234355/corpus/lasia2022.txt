@@ -1,0 +1,4 @@
+The constant phase element (CPE) is usually observed at solid electrodes. It is 
+a source of controversies and misunderstandings. In this Viewpoint, theory, 
+properties, experimental results, and the origin of the CPE are presented and 
+discussed.

@@ -1,0 +1,13 @@
+[
+  {
+    "run_id": "65194eb50e9fc5eb_20261208T234355",
+    "query_hash": "65194eb50e9fc5eb",
+    "question": "What approaches exist for interpreting CPE parameters and estimating effective capacitance? Why are the parameters Q and α strongly correlated during fitting, and how can this be taken into account when assessing the reliability of equivalent circuit parameters?",
+    "created_at": "2026-12-08T23:43:55Z",
+    "count": 6,
+    "status": "staged",
+    "cluster_backend": "cursor_chat",
+    "path": "literature/65194eb50e9fc5eb_20261208T234355",
+    "report_markdown": "literature/65194eb50e9fc5eb_20261208T234355/report.md"
+  }
+]

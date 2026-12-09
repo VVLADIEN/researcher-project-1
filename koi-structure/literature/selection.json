@@ -1,0 +1,40 @@
+{
+  "papers": [
+    {
+      "url": "https://doi.org/10.1149/1.2168377",
+      "title": "Enhanced Graphical Representation of Electrochemical Impedance Data",
+      "authors": "Mark E. Orazem, Nadine Pébère, Bernard Tribollet",
+      "year": "2006"
+    },
+    {
+      "url": "https://doi.org/10.1016/j.electacta.2009.10.065",
+      "title": "Determination of effective capacitance and film thickness from constant-phase-element parameters",
+      "authors": "Bryan Hirschorn, Mark E. Orazem, Bernard Tribollet, Vincent Vivier, Isabelle Frateur, Marco Musiani",
+      "year": "2010"
+    },
+    {
+      "url": "https://doi.org/10.1149/1.2044210",
+      "title": "A Linear Kronig‐Kramers Transform Test for Immittance Data Validation",
+      "authors": "Bernard A. Boukamp",
+      "year": "1995"
+    },
+    {
+      "url": "https://doi.org/10.1149/2.033306jes",
+      "title": "Dielectric Properties of Materials Showing Constant-Phase-Element (CPE) Impedance Response",
+      "authors": "Mark E. Orazem, Isabelle Frateur, Bernard Tribollet, Vincent Vivier, Sabrina Marcelin, Nadine Pébère, Annette L. Bunge, Erick A. White, Douglas P. Riemer, Marco Musiani",
+      "year": "2013"
+    },
+    {
+      "url": "https://doi.org/10.1021/acs.jpclett.1c03782",
+      "title": "The Origin of the Constant Phase Element",
+      "authors": "Andrzej Lasia",
+      "year": "2022"
+    },
+    {
+      "url": "https://doi.org/10.1016/S0022-0728(84)80324-1",
+      "title": "The analysis of electrode impedances complicated by the presence of a constant phase element",
+      "authors": "G.J. Brug, A.L.G. Van Den Eeden, M. Sluyters-Rehbach, J.H. Sluyters",
+      "year": "1984"
+    }
+  ]
+}

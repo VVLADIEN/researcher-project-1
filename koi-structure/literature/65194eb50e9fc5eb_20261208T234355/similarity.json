@@ -1,0 +1,158 @@
+{
+  "edges": [
+    {
+      "a": "Determination of effective capacitance and film thickness from constant-phase-element parameters",
+      "b": "The analysis of electrode impedances complicated by the presence of a constant phase element",
+      "similar_votes": 2,
+      "dissimilar_votes": 0,
+      "mean_confidence": 0.8,
+      "rationales": [
+        "Both calculate a capacitance from CPE parameters using a formula derived from an assumed time-constant distribution, and Brug's surface-distribution relation is the same type of solution as the surface case in my paper. My abstract does not print the formulas or name their sources, and it also covers normal distributions and film thickness, so an exact formula match cannot be confirmed.",
+        "Both obtain a capacitance from CPE parameters with a formula tied to an assumed time-constant distribution; Brug et al. derive C0 from Q, α and the resistances for a surface distribution, one of the two distribution types in their abstract. The abstract gives no formulas and does not name their source, and its normal-distribution and film-thickness analysis goes beyond the surface model in my paper."
+      ]
+    },
+    {
+      "a": "Dielectric Properties of Materials Showing Constant-Phase-Element (CPE) Impedance Response",
+      "b": "The analysis of electrode impedances complicated by the presence of a constant phase element",
+      "similar_votes": 2,
+      "dissimilar_votes": 0,
+      "mean_confidence": 0.525,
+      "rationales": [
+        "Both interpret CPE parameters through a physical distribution model instead of reading Q as a capacitance. The similarity is partial: Brug's model uses a surface distribution coupled to the resistances, while my abstract favours a power-law model for normal distributions and does not name the other three approaches.",
+        "Both interpret CPE parameters through a model of distributed properties instead of reading Q as a capacitance. The similarity is partial: Brug et al. distribute double-layer capacity along the electrode surface, while the abstract favours a power-law model for normal distributions and does not name the other three approaches."
+      ]
+    },
+    {
+      "a": "A Linear Kronig‐Kramers Transform Test for Immittance Data Validation",
+      "b": "Dielectric Properties of Materials Showing Constant-Phase-Element (CPE) Impedance Response",
+      "similar_votes": 0,
+      "dissimilar_votes": 2,
+      "mean_confidence": 0.9,
+      "rationales": [
+        "Their method tests the Kronig-Kramers compliance of data by a linear fit with predetermined relaxation times, while my paper evaluates physical interpretations of CPE parameters against independent measurements. Both are abstract-only, but the stated mechanisms are clearly different.",
+        "Their solution compares four physical interpretations of CPE parameters against independent measurements, with the power-law model the most reliable for normal distributions. Mine tests the data themselves for Kronig-Kramers compliance by a linear fit with predetermined relaxation times and does not interpret CPE parameters."
+      ]
+    },
+    {
+      "a": "A Linear Kronig‐Kramers Transform Test for Immittance Data Validation",
+      "b": "Determination of effective capacitance and film thickness from constant-phase-element parameters",
+      "similar_votes": 0,
+      "dissimilar_votes": 2,
+      "mean_confidence": 0.89,
+      "rationales": [
+        "Their solution validates data through fit residuals, whereas mine converts CPE parameters to effective capacitance and film thickness using distribution-specific formulas. The predetermined relaxation times in their test are a fitting basis, not a physical surface or normal time-constant distribution.",
+        "Their solution matches an effective-capacitance formula to a surface or normal time-constant distribution in order to derive film thickness. My paper's predetermined relaxation times serve a linear data-consistency test, not a physical distribution model, so the overlap is only in time-constant vocabulary."
+      ]
+    },
+    {
+      "a": "A Linear Kronig‐Kramers Transform Test for Immittance Data Validation",
+      "b": "The analysis of electrode impedances complicated by the presence of a constant phase element",
+      "similar_votes": 0,
+      "dissimilar_votes": 2,
+      "mean_confidence": 0.885,
+      "rationales": [
+        "Their method validates data with a linear Kronig-Kramers test, whereas Brug et al. derive CPE admittance equations and a stepwise analysis of faradaic and double-layer parameters. Brug et al. note that the CPE expressions satisfy the Kramers-Kronig relations and use a relaxation-time distribution, but as a physical interpretation, not as a data test.",
+        "Their solution derives C0 from Q, α and the resistances through a surface-distribution model, and extracts parameters sequentially with iterative readjustment of RΩ and α. Their internal-consistency check concerns model parameters, while mine tests Kronig-Kramers compliance of the data with a linear fit that needs no starting values."
+      ]
+    },
+    {
+      "a": "A Linear Kronig‐Kramers Transform Test for Immittance Data Validation",
+      "b": "Enhanced Graphical Representation of Electrochemical Impedance Data",
+      "similar_votes": 0,
+      "dissimilar_votes": 2,
+      "mean_confidence": 0.8,
+      "rationales": [
+        "Their method is a linear fit with predetermined relaxation times that tests Kronig-Kramers compliance through residuals, while mine plots and reads slopes and asymptotes to guide model development. My paper uses a Kramers-Kronig consistency check only as a supporting data-screening step, not as its main solution.",
+        "Their main solution is a sequential graphical extraction of α, Qeff and Re from impedance plots, whereas mine is a linear-fit validation test judged by residuals. There is partial overlap because their data checks include Kramers-Kronig consistency and measurement-model error analysis, but the findings present these as supporting steps, not the core method."
+      ]
+    },
+    {
+      "a": "A Linear Kronig‐Kramers Transform Test for Immittance Data Validation",
+      "b": "The Origin of the Constant Phase Element",
+      "similar_votes": 0,
+      "dissimilar_votes": 2,
+      "mean_confidence": 0.7,
+      "rationales": [
+        "Their abstract announces a discussion of CPE theory, properties, experimental results and origin, and describes no data-validation or fitting procedure comparable to my linear Kronig-Kramers test. Confidence is reduced because that abstract reports no concrete method or conclusions.",
+        "Their solution is a linear fit with predetermined relaxation times that tests immittance data for Kronig-Kramers compliance through residuals. My paper discusses the theory and origin of the CPE, and its abstract mentions no data-validation test; both sides are abstract-only, but the stated purposes clearly differ."
+      ]
+    },
+    {
+      "a": "Dielectric Properties of Materials Showing Constant-Phase-Element (CPE) Impedance Response",
+      "b": "Enhanced Graphical Representation of Electrochemical Impedance Data",
+      "similar_votes": 0,
+      "dissimilar_votes": 2,
+      "mean_confidence": 0.675,
+      "rationales": [
+        "Their method extracts α and Qeff graphically from the imaginary impedance and only cites a distribution model for conversion to capacitance, whereas my paper compares four ways of interpreting CPE parameters against independent measurements. Both hold that Q is not itself a capacitance when α < 1, but that is a shared caution, not a shared method; my paper is available as an abstract only.",
+        "My paper extracts α and Qeff graphically from the imaginary impedance and only cites Brug et al. for conversion to a film capacitance, whereas theirs compares four approaches to interpreting CPE parameters against independent measurements and favours the power-law model. Both separate Q from a true capacitance when α < 1, but that is a shared caution, not a shared method."
+      ]
+    },
+    {
+      "a": "Determination of effective capacitance and film thickness from constant-phase-element parameters",
+      "b": "Enhanced Graphical Representation of Electrochemical Impedance Data",
+      "similar_votes": 0,
+      "dissimilar_votes": 2,
+      "mean_confidence": 0.65,
+      "rationales": [
+        "Their contribution is the graphical extraction of α, Qeff and the ohmic resistance, while my paper matches effective-capacitance formulas to surface or normal time-constant distributions. The steps are complementary: their finding defers the Qeff-to-capacitance conversion to Brug et al. and gives no explicit formula for α < 1.",
+        "Their solution matches an effective-capacitance formula to a surface or normal time-constant distribution and derives film thickness; mine is a graphical procedure for obtaining α, Qeff and ohmic-resistance-corrected plots. My paper's Qeff is a CPE coefficient that could feed such a conversion, but for α < 1 the conversion itself is only referred to Brug et al."
+      ]
+    },
+    {
+      "a": "Enhanced Graphical Representation of Electrochemical Impedance Data",
+      "b": "The Origin of the Constant Phase Element",
+      "similar_votes": 0,
+      "dissimilar_votes": 2,
+      "mean_confidence": 0.65,
+      "rationales": [
+        "Their abstract describes a discussion of the theory, properties, experimental results and origin of the CPE, with no graphical or parameter-extraction method, while my paper's solution is a set of plots for impedance data. Confidence is limited because the abstract reports no method or conclusions.",
+        "Their solution is a graphical procedure: α from the log|Zj| slope, then Qeff from Zj, then an ohmic-resistance-corrected phase angle. My paper is a Viewpoint on the CPE's theory and origin, and its abstract describes no graphical or parameter-extraction procedure."
+      ]
+    },
+    {
+      "a": "Dielectric Properties of Materials Showing Constant-Phase-Element (CPE) Impedance Response",
+      "b": "The Origin of the Constant Phase Element",
+      "similar_votes": 0,
+      "dissimilar_votes": 2,
+      "mean_confidence": 0.425,
+      "rationales": [
+        "Their abstract only announces a discussion of CPE theory, properties, experimental results and origin, with no specific method comparable to my paper's comparison of interpretation approaches. The overlap shown is topical; confidence is low because the abstract is uninformative.",
+        "Their solution compares four approaches to interpreting CPE parameters against independent measurements and favours the power-law model for normal distributions. My paper's abstract shares the CPE topic but states no interpretation model, comparison or conclusion, so no similarity of method can be shown; the full text might differ."
+      ]
+    },
+    {
+      "a": "Determination of effective capacitance and film thickness from constant-phase-element parameters",
+      "b": "The Origin of the Constant Phase Element",
+      "similar_votes": 0,
+      "dissimilar_votes": 2,
+      "mean_confidence": 0.425,
+      "rationales": [
+        "Their abstract gives no formula, distribution model or capacitance-estimation procedure to set against my paper's distribution-specific effective-capacitance formulas. Only a shared CPE topic is visible, and the uninformative abstract cannot rule out similarity in the full text.",
+        "Their solution matches an effective-capacitance formula to a surface or normal time-constant distribution and derives film thickness from it. My abstract only says that the theory, properties, experimental results and origin of the CPE are discussed, and mentions no formula, distribution type or capacitance estimate."
+      ]
+    },
+    {
+      "a": "The Origin of the Constant Phase Element",
+      "b": "The analysis of electrode impedances complicated by the presence of a constant phase element",
+      "similar_votes": 0,
+      "dissimilar_votes": 2,
+      "mean_confidence": 0.4,
+      "rationales": [
+        "The overlap visible in the abstract is topical: both discuss CPE behaviour at solid electrodes, but the abstract gives no mechanism, formula or analysis procedure to compare with Brug et al.'s distribution model and stepwise analysis. Confidence is low because the full text could discuss the same surface-distribution or intrinsic double-layer explanations.",
+        "This is the closest topical overlap, since they contrast a surface-distribution and an intrinsic double-layer interpretation of the CPE, and my paper also discusses its origin. However, their solution is a set of capacitance relations and a sequential admittance analysis, and my abstract names no mechanism or method to match; confidence is low because the full text might cover these interpretations."
+      ]
+    }
+  ],
+  "not_judged": [
+    [
+      "Determination of effective capacitance and film thickness from constant-phase-element parameters",
+      "Dielectric Properties of Materials Showing Constant-Phase-Element (CPE) Impedance Response"
+    ],
+    [
+      "Enhanced Graphical Representation of Electrochemical Impedance Data",
+      "The analysis of electrode impedances complicated by the presence of a constant phase element"
+    ]
+  ],
+  "not_judged_reason": "Both papers of the pair were read by the same worker, so the exchange protocol produces no vote."
+}

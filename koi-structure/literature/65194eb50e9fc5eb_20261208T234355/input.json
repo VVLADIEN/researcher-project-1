@@ -1,0 +1,52 @@
+{
+  "run_id": "65194eb50e9fc5eb_20261208T234355",
+  "query_hash": "65194eb50e9fc5eb",
+  "question": "What approaches exist for interpreting CPE parameters and estimating effective capacitance? Why are the parameters Q and α strongly correlated during fitting, and how can this be taken into account when assessing the reliability of equivalent circuit parameters?",
+  "created_at": "2026-12-08T23:43:55Z",
+  "status": "staged",
+  "count": 6,
+  "papers": [
+    {
+      "title": "Enhanced Graphical Representation of Electrochemical Impedance Data",
+      "url": "https://doi.org/10.1149/1.2168377",
+      "authors": "Mark E. Orazem, Nadine Pébère, Bernard Tribollet",
+      "year": 2006,
+      "abstract": ""
+    },
+    {
+      "title": "Determination of effective capacitance and film thickness from constant-phase-element parameters",
+      "url": "https://doi.org/10.1016/j.electacta.2009.10.065",
+      "authors": "Bryan Hirschorn, Mark E. Orazem, Bernard Tribollet, Vincent Vivier, Isabelle Frateur, Marco Musiani",
+      "year": 2010,
+      "abstract": ""
+    },
+    {
+      "title": "A Linear Kronig‐Kramers Transform Test for Immittance Data Validation",
+      "url": "https://doi.org/10.1149/1.2044210",
+      "authors": "Bernard A. Boukamp",
+      "year": 1995,
+      "abstract": ""
+    },
+    {
+      "title": "Dielectric Properties of Materials Showing Constant-Phase-Element (CPE) Impedance Response",
+      "url": "https://doi.org/10.1149/2.033306jes",
+      "authors": "Mark E. Orazem, Isabelle Frateur, Bernard Tribollet, Vincent Vivier, Sabrina Marcelin, Nadine Pébère, Annette L. Bunge, Erick A. White, Douglas P. Riemer, Marco Musiani",
+      "year": 2013,
+      "abstract": ""
+    },
+    {
+      "title": "The Origin of the Constant Phase Element",
+      "url": "https://doi.org/10.1021/acs.jpclett.1c03782",
+      "authors": "Andrzej Lasia",
+      "year": 2022,
+      "abstract": ""
+    },
+    {
+      "title": "The analysis of electrode impedances complicated by the presence of a constant phase element",
+      "url": "https://doi.org/10.1016/S0022-0728(84)80324-1",
+      "authors": "G.J. Brug, A.L.G. Van Den Eeden, M. Sluyters-Rehbach, J.H. Sluyters",
+      "year": 1984,
+      "abstract": ""
+    }
+  ]
+}

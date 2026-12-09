@@ -1,0 +1,40 @@
+{
+  "worker_id": "w04",
+  "judgments": [
+    {
+      "their_paper_title": "Dielectric Properties of Materials Showing Constant-Phase-Element (CPE) Impedance Response",
+      "my_paper_title": "The Origin of the Constant Phase Element",
+      "similar": false,
+      "confidence": 0.5,
+      "rationale": "Their solution compares four approaches to interpreting CPE parameters against independent measurements and favours the power-law model for normal distributions. My paper's abstract shares the CPE topic but states no interpretation model, comparison or conclusion, so no similarity of method can be shown; the full text might differ."
+    },
+    {
+      "their_paper_title": "Determination of effective capacitance and film thickness from constant-phase-element parameters",
+      "my_paper_title": "The Origin of the Constant Phase Element",
+      "similar": false,
+      "confidence": 0.5,
+      "rationale": "Their solution matches an effective-capacitance formula to a surface or normal time-constant distribution and derives film thickness from it. My abstract only says that the theory, properties, experimental results and origin of the CPE are discussed, and mentions no formula, distribution type or capacitance estimate."
+    },
+    {
+      "their_paper_title": "Enhanced Graphical Representation of Electrochemical Impedance Data",
+      "my_paper_title": "The Origin of the Constant Phase Element",
+      "similar": false,
+      "confidence": 0.7,
+      "rationale": "Their solution is a graphical procedure: α from the log|Zj| slope, then Qeff from Zj, then an ohmic-resistance-corrected phase angle. My paper is a Viewpoint on the CPE's theory and origin, and its abstract describes no graphical or parameter-extraction procedure."
+    },
+    {
+      "their_paper_title": "The analysis of electrode impedances complicated by the presence of a constant phase element",
+      "my_paper_title": "The Origin of the Constant Phase Element",
+      "similar": false,
+      "confidence": 0.4,
+      "rationale": "This is the closest topical overlap, since they contrast a surface-distribution and an intrinsic double-layer interpretation of the CPE, and my paper also discusses its origin. However, their solution is a set of capacitance relations and a sequential admittance analysis, and my abstract names no mechanism or method to match; confidence is low because the full text might cover these interpretations."
+    },
+    {
+      "their_paper_title": "A Linear Kronig‐Kramers Transform Test for Immittance Data Validation",
+      "my_paper_title": "The Origin of the Constant Phase Element",
+      "similar": false,
+      "confidence": 0.8,
+      "rationale": "Their solution is a linear fit with predetermined relaxation times that tests immittance data for Kronig-Kramers compliance through residuals. My paper discusses the theory and origin of the CPE, and its abstract mentions no data-validation test; both sides are abstract-only, but the stated purposes clearly differ."
+    }
+  ]
+}

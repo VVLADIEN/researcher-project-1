@@ -1,0 +1,188 @@
+{
+  "findings": [
+    {
+      "paper_title": "Dielectric Properties of Materials Showing Constant-Phase-Element (CPE) Impedance Response",
+      "paper_url": "https://doi.org/10.1149/2.033306jes",
+      "answer": "The abstract reports comparing four approaches to interpreting CPE parameters (for human skin and two metal oxides) against independent measurements; the power-law model was the most reliable for systems with a normal distribution of properties. It warns that Q is not an accurate capacitance value, even when α is greater than 0.9. The provided text (abstract only) does not name the other three approaches, give any formulas, explain why Q and α are correlated during fitting, or say how to account for that correlation when assessing the reliability of equivalent circuit parameters.",
+      "solution_summary": "Interpret CPE parameters through a physical model suited to the property distribution (the power-law model for normal distributions), check the results against independent measurements, and do not equate Q with capacitance. Q–α fitting correlation is not addressed in the abstract.",
+      "quotes": [
+        {
+          "text": "Four approaches were used to interpret CPE parameters associated with the impedance response of human skin and two metal oxides in terms of characteristic frequencies and film thickness.",
+          "why": "Shows that several interpretation approaches exist, and identifies the systems studied and the quantities derived."
+        },
+        {
+          "text": "The values obtained with each approach were compared against independent measurements.",
+          "why": "Shows that the approaches were assessed by external comparison; this concerns the interpretation of CPE parameters, not the statistics of the fit."
+        },
+        {
+          "text": "The power-law model developed recently by Hirschorn et al.1,2 provided the most reliable interpretation for systems with a normal distribution of properties.",
+          "why": "Identifies the best-performing approach and limits that conclusion to normal distributions."
+        },
+        {
+          "text": "Readers are cautioned that the CPE parameter Q does not provide an accurate value for capacitance, even when the CPE exponent α is greater than 0.9.",
+          "why": "Directly supports the warning against reading Q as capacitance, even at α above 0.9."
+        }
+      ],
+      "worker_id": "w01",
+      "evidence": "abstract_only"
+    },
+    {
+      "paper_title": "Determination of effective capacitance and film thickness from constant-phase-element parameters",
+      "paper_url": "https://doi.org/10.1016/j.electacta.2009.10.065",
+      "answer": "The abstract associates two literature formulas for estimating effective capacitance from CPE parameters with either surface or normal time-constant distributions, so the formula must match the distribution type. For a normal distribution, the effective capacitance yields correct film thickness when local resistivity does not vary significantly, but considerable variation over the film thickness may lead to underprediction because the experimental frequency range may hide part of the film's capacitance contribution. The provided text (abstract only) does not give the formulas themselves, explain why Q and α are correlated during fitting, or say how to account for that correlation when assessing the reliability of equivalent circuit parameters.",
+      "solution_summary": "Identify whether the time-constant distribution is surface or normal, apply the corresponding effective-capacitance formula, and consider resistivity variation and the measured frequency range when deriving film thickness. Q–α fitting correlation is not addressed in the abstract.",
+      "quotes": [
+        {
+          "text": "Two different mathematical formulas for estimating effective capacitance from Constant-Phase-Element (CPE) parameters, taken from the literature, are associated unambiguously with either surface or normal time-constant distributions.",
+          "why": "Identifies the two approaches to estimating effective capacitance and the distribution types that distinguish them."
+        },
+        {
+          "text": "Application to different systems are used to illustrate the importance of using the correct formula that corresponds to a given type of distribution.",
+          "why": "Supports the requirement to match the formula to the distribution type."
+        },
+        {
+          "text": "Experiments and simulations are used to show that the effective capacitance obtained for a normal distribution yields correct values for the film thickness under conditions where the local resistivity does not vary significantly.",
+          "why": "States the condition under which the normal-distribution estimate gives correct film thickness, and the type of evidence used."
+        },
+        {
+          "text": "When the local resistivity varies considerably over the thickness of a film, the experimental frequency range may preclude observation of the capacitance contribution of a portion of the film, resulting in under prediction of the film thickness.",
+          "why": "Describes a limitation and the direction of the film-thickness error; it concerns physical interpretation, not parameter correlation."
+        }
+      ],
+      "worker_id": "w01",
+      "evidence": "abstract_only"
+    },
+    {
+      "paper_title": "Enhanced Graphical Representation of Electrochemical Impedance Data",
+      "paper_url": "https://doi.org/10.1149/1.2168377",
+      "answer": "The paper treats Q and α graphically: α is read from the high-frequency slope (-α) of log|Zj| versus log f, then inserted in Eq. 7 to give an effective CPE coefficient Qeff from Zj; Qeff is a true capacitance only when α = 1, and for α < 1 the text refers to Brug et al. for conversion to a film capacitance through a distributed-time-constant model. The text does not state or explain a Q-α correlation during fitting, and it reports no covariance, correlation matrix or joint confidence region. Its reliability guidance covers independent assessment of the ohmic resistance, use of Zj (which does not depend on that resistance), checking for a high-frequency plateau in Qeff at several frequencies, and excluding data affected by instrumental artifacts.",
+      "solution_summary": "Sequential graphical procedure: (1) α from the log|Zj| slope (AZ91 at 0.5 h: slope -0.856 ± 0.007); (2) Qeff from Eq. 7 using that α, averaged over the 10 highest frequencies; (3) Re chosen so that the corrected phase angle reaches its expected asymptote, -90α degrees. Inference from this procedure, not a statement in the paper: because α enters Eq. 7 and the choice of Re, an error in α carries over to both Qeff and Re. The paper gives no uncertainty for Qeff or Re in Table II and does not propagate the α uncertainty. Data checks: measurement-model analysis of the error structure, Kramers-Kronig consistency, and truncation from the measured 65 kHz to a few mHz down to 0.076 Hz-15.5 kHz. In the AZ91 data no clear Qeff asymptote was found, which the authors say may be due to high-frequency instrumental artifacts. Not addressed: an explicit formula converting Q and α to capacitance for α < 1 (only cited), compensating errors between Re and α in regression, and statistical identifiability of Q and α. Internal inconsistency: Table II and the results text show α increasing with immersion time (0.856 to 0.877), while the Discussion refers to a decrease in α.",
+      "quotes": [
+        {
+          "text": "The imaginary part of the impedance is independent of electrolyte resistance, so correction for ohmic resistance is not needed.",
+          "why": "Explains why α and Qeff are estimated from Zj: the estimate avoids error in the ohmic resistance."
+        },
+        {
+          "text": "Incorrect estimates for Re,est can give the appearance of an additional high-frequency relaxation process. When possible, an assessment of Re,est should be made independently of the regression.",
+          "why": "Reliability warning about the ohmic resistance. It concerns a spurious relaxation process and does not state an Re-α or Q-α correlation."
+        },
+        {
+          "text": "Measurement at several different frequencies should be used to ensure that the CPE coefficient is obtained at a frequency sufficiently larger than the largest characteristic relaxation frequency for the system.",
+          "why": "Gives the frequency-range condition for a trustworthy Qeff in a reactive system."
+        },
+        {
+          "text": "to obtain an apparent CPE coefficient Qeff. The resulting values of Qeff are presented in Fig. 12. The absence of a clearly identifiable asymptote may be attributed to high-frequency instrumental artifacts. The values for the CPE coefficient provided in Table II represent the average over the values for the 10 highest frequencies.",
+          "why": "Shows the second step of the sequential procedure (the sentence begins by using α in Eq. 7) and its practical limit: no clear plateau in real data, so an average was reported."
+        },
+        {
+          "text": "A feature found at high frequencies was attributed to instrumental artifacts; thus, the experimental frequency ranged used for this study was truncated to 0.076 Hz to 15.5 kHz.",
+          "why": "Documents removal of artifact-affected data before CPE parameters were extracted. The wording 'ranged' is as in the corpus."
+        },
+        {
+          "text": "yield an effective CPE coefficient Qeff which can be related to the film capacitance through a model of the distributed time constants following Brug et al.8",
+          "why": "Shows that for α < 1 Qeff is not itself a capacitance and needs a physical distribution model. The trailing 8 is the reference number."
+        }
+      ],
+      "worker_id": "w02",
+      "evidence": "full_text"
+    },
+    {
+      "paper_title": "The analysis of electrode impedances complicated by the presence of a constant phase element",
+      "paper_url": "https://doi.org/10.1016/S0022-0728(84)80324-1",
+      "answer": "The paper contrasts two interpretations of the CPE: a surface distribution of double-layer capacity, for which a capacitance C0 can be calculated from Q, α and the resistances, and an intrinsic double-layer property, for which Q does not depend on the solution resistance. The text does not state a Q-α correlation during fitting; the compensation it describes is between the ohmic resistance RΩ and α, where a misestimated RΩ almost inevitably leads to an erroneous α. It recommends determining RΩ and α independently where possible, readjusting them iteratively, and checking the internal consistency of the results.",
+      "solution_summary": "Notation: Brug's α equals 1 - α of the modern convention, and Brug's Q is the inverse of the modern Q. Distribution model, ideally polarized electrode (Eq. 5): Q^-1 = C0^(1-α) RΩ^(-α), so C0 = (Q^-1 RΩ^α)^(1/(1-α)); in modern notation C0 = [Q RΩ^(1-α)]^(1/α). With uniform irreversible charge transfer (Eq. 20): Q^-1 = C0^(1-α) (RΩ^-1 + Rct^-1)^α; in modern notation Q = C0^α (RΩ^-1 + Rct^-1)^(1-α). Formulas were reconstructed from OCR-damaged equations and checked for consistency with Eqs. 1a, 4a and 19. The sequential analysis for the irreversible case is: subtract RΩ (extrapolated to infinite frequency, preferably outside the faradaic region), obtain α and Rct from the straight line YE' versus YE'' (Eq. 35), then obtain Q from log YE'' versus log ω (Eq. 36). For the oxalate system, a variation in α of ±0.003 and in RΩ of ±0.03 Ω cm2 gave equal errors at the highest plotted frequency (1200 Hz), and the RΩ error fell off more strongly at lower frequencies. A seemingly linear admittance plot also misled the analysis there: treating the high-frequency data as irreversible gave inconsistent Rct and Warburg values and a frequency-dependent Q^-1. Limits stated by the authors: the meaning of C0 remains obscure while the origin of the CPE is unknown, and their experiments could not discriminate between the two models. Not addressed: the cause of a statistical Q-α correlation, covariance or confidence-region analysis, and instrumental artifacts as a source of error in the CPE parameters.",
+      "quotes": [
+        {
+          "text": "In this concept there would be no reason for the solution resistance to influence the CPE and consequently the parameter Q in eqns. (1)-(3) is a property of the electrical double-layer only",
+          "why": "States the intrinsic double-layer interpretation, in which Q is independent of RΩ, in contrast to the distribution model of Eq. 5."
+        },
+        {
+          "text": "it clearly shows in conjunction with eqns. (15) and (20) that the CPE is coupled not only to the solution resistance but also to the charge-transfer resistance",
+          "why": "Basis of the Brug capacitance relation with a faradaic process: under surface heterogeneity, converting Q to C0 requires both resistances. This is a physical-model coupling, not a fitting correlation."
+        },
+        {
+          "text": "will be found to depend on the applied frequency, and are therefore of limited significance.",
+          "why": "Criticizes 'double-layer capacities' taken as Y''/ω at some frequency; the authors prefer C0 if the distribution model is adopted."
+        },
+        {
+          "text": "most inevitably a also will be adjusted to an erroneous value in order to obtain a reasonable frequency dependence of",
+          "why": "Key statement on compensating errors: the sentence opens with 'after a misestimation of' the ohmic resistance. The pair is RΩ-α, not Q-α. The 'a' is the OCR rendering of α."
+        },
+        {
+          "text": "this kind of \"compensating\" adjustment helps us to find a reliable value for",
+          "why": "The authors add that the charge-transfer term (Rct^-1, OCR-damaged after this excerpt) can still be reliable as a starting value for further fitting and readjustment, even when RΩ and α are individually wrong."
+        },
+        {
+          "text": "it will be favourable if a is known from independent measurements, e.g. outside the faradaic region, or performed in the absence of the electroactive species.",
+          "why": "Practical way to constrain α independently before fitting the faradaic parameters. The 'a' is the OCR rendering of α. The paper's own data show α varying with potential, so transferring α between potentials needs care."
+        }
+      ],
+      "worker_id": "w02",
+      "evidence": "full_text"
+    },
+    {
+      "paper_title": "A Linear Kronig‐Kramers Transform Test for Immittance Data Validation",
+      "paper_url": "https://doi.org/10.1149/1.2044210",
+      "answer": "The abstract (the only text available) bears on the question only indirectly: it describes a linear test of whether immittance data comply with the Kronig-Kramers relations, with non-compliance visible in the residuals plot. Applying this test before judging equivalent circuit parameters is an inference from its data-validation purpose, not a claim in the abstract. The abstract does not address CPE interpretation, effective capacitance, the Q–α correlation or its cause, or parameter uncertainties, covariance or confidence intervals in equivalent circuit fitting.",
+      "solution_summary": "Linear Kronig-Kramers test: fit a model with a predetermined set of relaxation times to the imaginary part, the real part or the complete complex data set, then inspect the mismatch or residuals. No starting values are needed; the stated main limitation is matrix size and matrix inversion accuracy. The test checks data consistency; the abstract does not present it as a way to resolve Q–α correlation or to establish that a particular circuit or its parameters are reliable.",
+      "quotes": [
+        {
+          "text": "A method is described with which immittance data can be tested for Kronig‐Kramers compliance.",
+          "why": "States the paper's scope: testing the data, not interpreting CPE parameters."
+        },
+        {
+          "text": "this method is linear in nature and is based on a predetermined set of relaxation times",
+          "why": "Identifies the basis of the test: a linear model with relaxation times fixed in advance."
+        },
+        {
+          "text": "the first two are based on a linear fit of the model function to the imaginary part or to the real part of the data set",
+          "why": "Describes the first two modes of operation."
+        },
+        {
+          "text": "With the fit parameters the corresponding real or imaginary dispersion can be calculated and compared with the actual measurement.",
+          "why": "Shows how the single-part fits provide a consistency check against the other part of the measurement."
+        },
+        {
+          "text": "In the third mode a complex model function is fitted to the complete data set.",
+          "why": "Describes the third mode, a fit to the complete complex data set."
+        },
+        {
+          "text": "it will not be able to reproduce the data set satisfactory in the case of nonK‐K behavior, as can be observed from the residuals plot",
+          "why": "Gives the diagnostic criterion: non-compliant data are poorly reproduced, which shows in the residuals."
+        },
+        {
+          "text": "Due to its linear nature, no starting values are needed for the data validation.",
+          "why": "Supports the statement that no starting values are needed and confirms that the purpose is data validation."
+        },
+        {
+          "text": "The main limitation of this procedure is the size of the matrix and the accuracy of the matrix inversion",
+          "why": "States the main limitation of the procedure."
+        }
+      ],
+      "worker_id": "w03",
+      "evidence": "abstract_only"
+    },
+    {
+      "paper_title": "The Origin of the Constant Phase Element",
+      "paper_url": "https://doi.org/10.1021/acs.jpclett.1c03782",
+      "answer": "Only the abstract is available. It states that the CPE is usually observed at solid electrodes, calls it a source of controversies and misunderstandings, and says that the CPE's theory, properties, experimental results and origin are discussed, without reporting any conclusions. It does not address specific approaches to interpreting CPE parameters, effective-capacitance estimation, the correlation between Q and α during fitting, or the reliability of equivalent circuit parameters.",
+      "solution_summary": "Context only: a Viewpoint on the theory, properties, experimental results and origin of the CPE. The abstract gives no formula, fitting procedure, correlation analysis or uncertainty assessment.",
+      "quotes": [
+        {
+          "text": "The constant phase element (CPE) is usually observed at solid electrodes.",
+          "why": "Supports the statement about where CPE behaviour is usually observed."
+        },
+        {
+          "text": "a source of controversies and misunderstandings",
+          "why": "Supports the statement that the CPE is contested and misunderstood; the abstract does not say which aspects are disputed."
+        },
+        {
+          "text": "properties, experimental results, and the origin of the CPE are presented and",
+          "why": "Shows the declared scope of the paper (the quote stays within one line of the corpus file); it names topics but gives no findings on effective capacitance, Q–α correlation or parameter reliability."
+        }
+      ],
+      "worker_id": "w04",
+      "evidence": "abstract_only"
+    }
+  ]
+}
